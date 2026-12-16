@@ -3,6 +3,19 @@
     <channel>
         <title>Shout</title>
         <item>
+            <title>Version 1.4.3</title>
+            <pubDate>Wed, 16 Dec 2026 14:32:37 +0000</pubDate>
+            <sparkle:version>1.4.3</sparkle:version>
+            <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/messisawesome10/shout-releases/releases/download/v1.4.3/Shout-1.4.3.zip"
+                sparkle:edSignature="CDPljqCKBISTsEPQoO4BU+7YgA+MR9rFXoMNkJMKuHbVr/pUuzEebd36jgVo8Bc4CfNJAR/ZlxcTIMyD2plkCg=="
+                length="35621869"
+                type="application/octet-stream"
+            />
+        </item>
+        <item>
             <title>Version 1.4.2</title>
             <pubDate>Mon, 14 Dec 2026 16:08:49 +0000</pubDate>
             <sparkle:version>1.4.2</sparkle:version>
